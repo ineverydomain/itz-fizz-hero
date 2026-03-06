@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/itz-fizz-hero/static/css/main.36d63e8c.css",
+    "main.js": "/itz-fizz-hero/static/js/main.6d0764d7.js",
+    "static/js/453.9ff9ad9e.chunk.js": "/itz-fizz-hero/static/js/453.9ff9ad9e.chunk.js",
+    "index.html": "/itz-fizz-hero/index.html",
+    "main.36d63e8c.css.map": "/itz-fizz-hero/static/css/main.36d63e8c.css.map",
+    "main.6d0764d7.js.map": "/itz-fizz-hero/static/js/main.6d0764d7.js.map",
+    "453.9ff9ad9e.chunk.js.map": "/itz-fizz-hero/static/js/453.9ff9ad9e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.36d63e8c.css",
+    "static/js/main.6d0764d7.js"
+  ]
+}
