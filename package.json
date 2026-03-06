@@ -2,7 +2,7 @@
   "name": "itz-fizz-hero",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://YOUR_USERNAME.github.io/itz-fizz-hero",
+  "homepage": "https://ineverydomain.github.io/itz-fizz-hero",
   "dependencies": {
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
@@ -19,7 +19,6 @@
     "postcss": "^8.5.8",
     "tailwindcss": "^3.4.19"
   },
-  "homepage": "https://ineverydomain.github.io/itz-fizz-hero",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
